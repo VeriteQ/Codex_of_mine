@@ -1,0 +1,8 @@
+openai:
+  display_name: 梁截面统计
+  short_description: 从DWG图纸提取梁截面标注并按支模高度分类统计输出Excel
+  default_prompt: >-
+    处理指定文件夹中的DWG图纸文件（按"x层梁-层高x.xx米.dwg"格式命名），
+    转换为Excel后提取梁截面标注（格式如"300x600"），
+    汇总后按截面面积分为高支模（>=500000mm²）和普通支模两类分别输出统计文件。
+    每种截面只保留最大支模高度。
